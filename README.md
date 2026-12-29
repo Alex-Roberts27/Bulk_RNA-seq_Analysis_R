@@ -1,3 +1,2 @@
-# Research_Macrophages_Plots
 Code for making plots with bulk RNA-seq data
-From Experiment #9 in the fall.
+Exploring how infection with either DB62 or EW46 (viruses) changes gene expression in macrophage cells.
